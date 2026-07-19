@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ksatria.space - IMK Mockup & Prototype</title>
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <div class="app-container">
+        
+        <!-- SIDEBAR: Slide List & Categories -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <div class="logo-text">
+                        <h1>ksatria<span>.space</span></h1>
+                        <p>IMK Prototype &bull; 30 Slide</p>
+                    </div>
+                </div>
+                <button class="toggle-sidebar-btn" id="toggleSidebar" title="Sembunyikan Sidebar">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+            </div>
+
+            <!-- Progress Indicator -->
+            <div class="progress-section">
+                <div class="progress-info">
+                    <span>Progress Presentasi</span>
+                    <span id="progress-percent">0%</span>
+                </div>
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="main-progress-bar"></div>
+                </div>
+            </div>
+
+            <!-- Slide Categories -->
+            <nav class="slide-navigation">
+                <div class="nav-group">
+                    <div class="nav-group-title">Onboarding & Auth (1-5)</div>
+                    <ul class="slide-list" id="list-group-auth"></ul>
+                </div>
+                <div class="nav-group">
+                    <div class="nav-group-title">Core Dashboard (6-9)</div>
+                    <ul class="slide-list" id="list-group-dashboard"></ul>
+                </div>
+                <div class="nav-group">
+                    <div class="nav-group-title">LMS - Edlink Modules (10-16)</div>
+                    <ul class="slide-list" id="list-group-lms"></ul>
+                </div>
+                <div class="nav-group">
+                    <div class="nav-group-title">Teams Collaboration (17-24)</div>
+                    <ul class="slide-list" id="list-group-teams"></ul>
+                </div>
+                <div class="nav-group">
+                    <div class="nav-group-title">Academic & Portal (25-28)</div>
+                    <ul class="slide-list" id="list-group-academic"></ul>
+                </div>
+                <div class="nav-group">
+                    <div class="nav-group-title">Settings & Copilot (29-30)</div>
+                    <ul class="slide-list" id="list-group-settings"></ul>
+                </div>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <div class="avatar"><i class="fa-solid fa-user-tie"></i></div>
+                    <div class="user-detail">
+                        <h4>Kelompok IMK</h4>
+                        <p>Ksatria Space Team</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- MAIN VIEW: Device Mockup & HCI Analysis -->
+        <main class="main-content">
+            
+            <!-- Header bar for current slide title and group -->
+            <header class="content-header">
+                <div class="slide-title-area">
+                    <button class="open-sidebar-btn" id="openSidebar" title="Tampilkan Sidebar">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <div>
+                        <span class="slide-category" id="current-slide-category">Kategori Slide</span>
+                        <h2 class="slide-title" id="current-slide-title">Judul Layar Mockup</h2>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="theme-toggle-btn" id="themeToggle" title="Ganti Tema">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <button class="keyboard-info-btn" id="keyboardInfo" title="Pintasan Keyboard">
+                        <i class="fa-solid fa-keyboard"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Workspace: Mockup Viewport & HCI Sidebar -->
+            <div class="workspace">
+                
+                <!-- Mockup View Container (Desktop / Mobile frame dynamically) -->
+                <div class="mockup-section">
+                    <div class="mockup-frame-wrapper" id="mockup-frame-wrapper">
+                        <!-- Controls for simulated browser/phone window -->
+                        <div class="device-controls" id="device-controls">
+                            <!-- Left: window buttons -->
+                            <div class="window-buttons">
+                                <span class="dot close"></span>
+                                <span class="dot minimize"></span>
+                                <span class="dot expand"></span>
+                            </div>
+                            <!-- Center: address bar -->
+                            <div class="address-bar">
+                                <i class="fa-solid fa-lock text-success"></i>
+                                <span id="mockup-url">https://ksatria.space</span>
+                            </div>
+                            <!-- Right: device specific controls -->
+                            <div class="device-actions">
+                                <i class="fa-solid fa-rotate-right"></i>
+                            </div>
+                        </div>
+
+                        <!-- Device viewport where dynamic HTML is loaded -->
+                        <div class="device-viewport" id="device-viewport">
+                            <!-- UI content generated by JavaScript goes here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- HCI/UX Rationale Analysis Panel (Right side) -->
+                <section class="hci-section">
+                    <div class="hci-card">
+                        <div class="hci-card-header">
+                            <span class="badge"><i class="fa-solid fa-brain"></i> IMK / HCI Analysis</span>
+                        </div>
+                        <div class="hci-card-body">
+                            <div class="feature-description">
+                                <h3>Deskripsi Fitur</h3>
+                                <p id="feature-desc-text">Deskripsi detail mengenai layar mockup ini...</p>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="hci-heuristics">
+                                <h3>Prinsip Desain & Heuristik</h3>
+                                <div id="hci-heuristics-content">
+                                    <!-- Dynamic list of heuristics applied on this screen -->
+                                </div>
+                            </div>
+                            <div class="divider"></div>
+                            <div class="user-flow">
+                                <h3>Alur Pengguna (User Flow)</h3>
+                                <p id="user-flow-text">Penjelasan alur pengguna saat berinteraksi di layar ini...</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- CONTROLS FOOTER: Slideshow Player & Nav -->
+            <footer class="controls-footer">
+                <div class="footer-left">
+                    <button class="nav-btn prev-btn" id="prevSlideBtn" title="Slide Sebelumnya (Arrow Left)">
+                        <i class="fa-solid fa-arrow-left"></i> Kembali
+                    </button>
+                </div>
+                <div class="footer-center">
+                    <div class="slideshow-controls">
+                        <button class="control-btn" id="playBtn" title="Mainkan Otomatis (Autoplay)">
+                            <i class="fa-solid fa-play"></i>
+                        </button>
+                        <span class="slide-indicator">Slide <span id="current-slide-num">1</span> dari <span id="total-slides-num">30</span></span>
+                    </div>
+                </div>
+                <div class="footer-right">
+                    <button class="nav-btn next-btn" id="nextSlideBtn" title="Slide Berikutnya (Arrow Right)">
+                        Lanjut <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </footer>
+        </main>
+
+    </div>
+
+    <!-- Keyboard Shortcuts Modal -->
+    <div class="modal" id="shortcutsModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Pintasan Keyboard (Shortcuts)</h2>
+                <button class="close-modal-btn" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="shortcut-item">
+                    <kbd><i class="fa-solid fa-arrow-right"></i></kbd> atau <kbd>Space</kbd>
+                    <span>Lanjut ke slide berikutnya</span>
+                </div>
+                <div class="shortcut-item">
+                    <kbd><i class="fa-solid fa-arrow-left"></i></kbd>
+                    <span>Kembali ke slide sebelumnya</span>
+                </div>
+                <div class="shortcut-item">
+                    <kbd>P</kbd>
+                    <span>Play / Pause Autoplay</span>
+                </div>
+                <div class="shortcut-item">
+                    <kbd>T</kbd>
+                    <span>Ganti Tema (Gelap / Terang)</span>
+                </div>
+                <div class="shortcut-item">
+                    <kbd>S</kbd>
+                    <span>Sembunyikan / Tampilkan Sidebar</span>
+                </div>
+                <div class="shortcut-item">
+                    <kbd>Esc</kbd>
+                    <span>Tutup jendela shortcut ini</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- App Script -->
+    <script src="app.js"></script>
+</body>
+</html>
